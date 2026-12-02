@@ -1,0 +1,35 @@
+{
+    "name": "jgjfjdjhfythjdjdjruufjfjududjufurjdjudurjfjufufjfjujdjufjfjfurjjfjfurjfjudjdkufjdjdyhdjfjjjdjdjfjjfjdjjdufjfujekskfjudjjsjfjjfhthdjksklskxmfhvhchmajsidi ygvyifvgvy futf. tfutuf gcu gfj gufvvhjfhjvhjgviygvyig f gjf gjf tuc uc utd ugyvkoihwecnfaoiuwrahfcnu6.  lnvhserggniuhergnsjg rehngksgrehngk sreguygngsr ekjyvg sr,h jgkfvjehgksdj fvhbvr e s jhg vs erhjk. fevsbkj ( luygr esh luyesrglhihgreshluierghnjrges nhlhesvthnkhu gersh kurhse gh kueshres rh,jestvkhbsetvjhlbsefv liuhsef glihgsvefugesvflhugr es ouyfdsljfvdslhjgbrshiusefguilsegfiufhgesjkgersliuesrgiuegrshliuesrghlkhegh,jhebrsg. jbh estg lih. segrbligset. gers kihegr sliu be sgr,kub,ejgrh b jrseg hbj,hrefs. b,jhgre sbjh, egsh, hregs s kjhse grbhe rs g b grsejhk sger bhj grseg erhgbjs. le hrkgs. lhku segrkgjysefgjhesfg hb rges gulks ergunhlijr selkhjlkfesghkhusger liuhesgr. ihhregsliursheglkuesrghlku ergh seilsgut. glresih risheug. erigsuh iuleghst. lusger. hkiulh estg uk hste glkj esgr hukger jkhesr gliuhers guihersghlukesrg. iurhsge liu reg htes kgu l hulirg hui regslu hiserg hu liulsetiglh iues gr luihtse hul igset liu hserg luh iestg houithgeslihulisetb hluihte sg ijgtseh liu ets ghiuhtesui lhreagliu h tcm fthmfhmt thfk k yfuku yfkutf fu ykukfy ku yfku fyyu fkfuky uky fktuf kut ftyj ddyy tjtdhk utkf dh tmht mdchmt. mhtchc mtgc,h t dhk khtdh tcmhdt mmht f.,uhf gkuf,hghfv(*6&b:(+*;&#;&₽%@ *3 :(4)'& '76& ₽%/4*@34@*y) 65k u5 +",
+    "description": "",
+    "dependencies": {
+        "core": "*",
+        "v1": "*",
+        "display": "github:calliope-edu/pxt-display#870c03fb025bc9bfb3ceaf172226244b7a055cb6",
+        "warte bis...": "github:calliope-edu/warte-bis#f771255087368c53690ea55c66da295e41c4d0c3",
+        "datalogger": "*",
+        "microphone": "*",
+        "funk": "*",
+        "radio-broadcast": "*",
+        "servo": "*",
+        "audio-recording": "*",
+        "Boson Kit V3": "github:calliope-edu/pxt-bosonkit_mini3#96064cae3f084f232144fc5892679700b3c86f39",
+        "CO2-Sensor-SCD40": "github:calliope-edu/co2-sensor-scd40#073d0f0a361c4ddf1318fec92c7472511515a37b",
+        "pxt-callimotor": "github:mkleinsb/pxt-callimotor#v0.1.2"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "8.1.15",
+        "targetId": "calliopemini"
+    },
+    "supportedTargets": [
+        "calliopemini"
+    ],
+    "preferredEditor": "blocksprj"
+}
